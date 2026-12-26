@@ -12,6 +12,14 @@ The screenshot shows a **reference 1 kWp PV system**, using real PVGIS-ERA5 TMY 
 
 For the main assessment boundary excluding urban-village residences, the author's current Guangzhou thesis draft reports **177.94 km²** of suitable rooftop area, **37.37 GWp** of technical DC capacity, **43.35 TWh/year** of typical-year generation potential, and **19.15 Mt CO₂/year** of estimated operational emission reductions. An additional **10.73 TWh/year** from urban-village residences is a separately reported conditional reserve. These thesis totals cannot be reproduced from this repository's synthetic building example. See the [scope note](docs/thesis-aggregate-results.md). No thesis manuscript or building-level research data is included.
 
+## Interactive example
+
+[Compare rooftop layouts in Guangzhou](https://michaeloan.github.io/lab.html#solar) · [View the research and interface](https://michaeloan.github.io/rooftop-pv.html)
+
+The browser demo uses 25 precomputed combinations of panel tilt and orientation. Change the usable area or module power density, inspect monthly AC generation, and export a CSV. With 100 m² at 200 W/m², south-facing panels tilted at 20° give 20 kWp and an estimated 21,597.8 kWh per year.
+
+The demo uses hourly NASA POWER weather for 2023 and a simplified model. The repository example uses a PVGIS typical meteorological year and pvlib. To reproduce the repository example with its own inputs, follow the local setup below.
+
 ## Quick start
 
 Python 3.10+ is required. From the repository root:
